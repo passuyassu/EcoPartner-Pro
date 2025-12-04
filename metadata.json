@@ -1,0 +1,8 @@
+{
+  "name": "EcoPartner Pro",
+  "description": "An all-in-one AI-powered platform for climate action, featuring carbon tracking, waste sorting, and eco-travel planning.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
